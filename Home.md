@@ -1,3 +1,3 @@
 Welcome to the MibTeX wiki!
 
-[Building and running MibTeX in eclipse](https://github.com/SoftVarE-Group/MibTeX/wiki/Building-and-running-MibTeX-in-eclipse)
+[Building and Running Mibtex in Eclipse](https://github.com/SoftVarE-Group/MibTeX/wiki/Building-and-Running-Mibtex-in-Eclipse)
