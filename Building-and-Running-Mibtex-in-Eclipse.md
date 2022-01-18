@@ -1,4 +1,4 @@
-# How to build and run MibTeX in eclipse
+# How to Build and Run Mibtex in Eclipse
 
 ## I. Import the MibTeX project as a Maven project und build it
 
